@@ -69,7 +69,7 @@ local Config = {
 	Credits = {
 		{ "👑", "Creator & owner", "Roy aich" },
 		{ "🎨", "Prompt & visual references", "ChatGPT (made with Figma and UI/UX Designer)" },
-		{ "⚙️", "Implementation & engineering", "Claude" },
+		{ "⚙️", "Sleeping Agent", "Claude" },
 	},
 
 	-- Brand assets. Priority per asset: RobloxId (if you upload it) → embedded file cache
